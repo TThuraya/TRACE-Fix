@@ -1,0 +1,11 @@
+# data, model outputs and caches are not part of the repository
+data/totalseg_v300_compact/
+results/
+features/
+logs/
+visual_evidence/
+
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/

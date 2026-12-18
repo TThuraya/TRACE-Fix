@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "TRACE-Fix: Diagnosing and Repairing the Failing Stage in Reasoning Segmentation"
+type: software
+authors:
+  - family-names: Behzad
+    given-names: Muzammil
+    affiliation: "King Fahd University of Petroleum and Minerals"
+  - family-names: Alzubaidi
+    given-names: Thuraya
+    affiliation: "King Fahd University of Petroleum and Minerals"
+repository-code: "https://github.com/TThuraya/TRACE-Fix"

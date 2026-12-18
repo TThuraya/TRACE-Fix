@@ -1,0 +1,6051 @@
+{
+ "seed": 20261065,
+ "k": null,
+ "split": "test",
+ "test_ids_sha256": "dba1f5a323a1969ee6d97e7ffa1ef9a037a5bb9744288df18abbc63ef3339fc6",
+ "min_area": 769,
+ "edge": 3,
+ "min_body": 0.1,
+ "targets": [
+  "kidney_left",
+  "kidney_right",
+  "lung_upper_lobe_left",
+  "lung_upper_lobe_right",
+  "liver",
+  "spleen"
+ ],
+ "twin_min": 200,
+ "note": "test cohort: every eligible test scan per target",
+ "eligible_per_target": {
+  "kidney_left": 44,
+  "kidney_right": 43,
+  "lung_upper_lobe_left": 39,
+  "lung_upper_lobe_right": 39,
+  "liver": 54,
+  "spleen": 56
+ },
+ "rejected": [
+  {
+   "case_id": "s1357",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1631",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0907",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1728",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1355",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1112",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0459",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1542",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s2048",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1057",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0673",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1997",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1436",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0440",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1176",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0295",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1834",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1455",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1951",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1773",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2081",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1573",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1564",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1504",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1075",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0684",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2073",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s0735",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s2060",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1531",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s2139",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0829",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1096",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0482",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1641",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1053",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1593",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1736",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1240",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1933",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0753",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0802",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1094",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1762",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1195",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1458",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0470",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1184",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1446",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1827",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1323",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1626",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1932",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2016",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1551",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1725",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0040",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s0230",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1119",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1192",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1541",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1249",
+   "target": "kidney_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s0951",
+   "target": "kidney_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1051",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1463",
+   "target": "kidney_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1932",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1463",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1057",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1564",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1997",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1355",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2016",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1446",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1773",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0295",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0802",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1094",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1357",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1834",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s2048",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1762",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1641",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1725",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1728",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1933",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1531",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s2060",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1436",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0482",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1593",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1051",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0951",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1504",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2139",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0499",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1192",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0459",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2081",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0561",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s0753",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1195",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0907",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1551",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1631",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1736",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1458",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1542",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1323",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0735",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1455",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1541",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1119",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0308",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s0470",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0673",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1951",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1053",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0440",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1075",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1827",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1573",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0829",
+   "target": "kidney_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1377",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s0230",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1096",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1112",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2073",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s0684",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1943",
+   "target": "kidney_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1184",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1626",
+   "target": "kidney_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2081",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2040",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1458",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0450",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1564",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1355",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0295",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1542",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1854",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1192",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1377",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1051",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2073",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1057",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0673",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1806",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1933",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1322",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1593",
+   "target": "lung_upper_lobe_left",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1446",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1641",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1053",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0684",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0291",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0311",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0505",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1834",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2060",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1551",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1531",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0013",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1728",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1195",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1386",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1785",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0235",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0236",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0951",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0907",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0038",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1463",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1096",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1573",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2119",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1075",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1184",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2133",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1626",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2137",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0441",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1121",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2036",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1347",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2139",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1932",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2048",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1775",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0308",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1736",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0119",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1504",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1357",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0244",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1112",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0468",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1943",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2123",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1725",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1951",
+   "target": "lung_upper_lobe_left",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1212",
+   "target": "lung_upper_lobe_left",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0673",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1051",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0235",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1121",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1212",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2040",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0951",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2137",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0684",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0119",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1736",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1458",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1943",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1053",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2073",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1386",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1195",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1096",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2060",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2036",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0441",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2119",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1504",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1355",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1834",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0038",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0505",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1531",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1785",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1322",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1932",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0244",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0291",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1075",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0295",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1725",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1057",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2123",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1775",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1573",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0013",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2048",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1951",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0450",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1593",
+   "target": "lung_upper_lobe_right",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1806",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1192",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2081",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1463",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1112",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1446",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1728",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1357",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0236",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1347",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1564",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2133",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0308",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1542",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1551",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1854",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0311",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1377",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0468",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1626",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1184",
+   "target": "lung_upper_lobe_right",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0907",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2139",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1933",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1641",
+   "target": "lung_upper_lobe_right",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1551",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1112",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1725",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1051",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0802",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1626",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0459",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1827",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2048",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1641",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1762",
+   "target": "liver",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1631",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2123",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1184",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1728",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1436",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1773",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2016",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0951",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0753",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0450",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2060",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1323",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1573",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0468",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2139",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1121",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0482",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1195",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0829",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0295",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0907",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0230",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1119",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1504",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1192",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1933",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1951",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1541",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1357",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0673",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0470",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0684",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2081",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1094",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1053",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1096",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1355",
+   "target": "liver",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1075",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1932",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0308",
+   "target": "liver",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1458",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1463",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1736",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1057",
+   "target": "liver",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1773",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1195",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0829",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1736",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1827",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2016",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s2048",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1323",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0450",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0295",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1551",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1762",
+   "target": "spleen",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1542",
+   "target": "spleen",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s0673",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1631",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1458",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2081",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1053",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0802",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1463",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0470",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1075",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1192",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0468",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0482",
+   "target": "spleen",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1057",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0459",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1626",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0684",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1051",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0907",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1932",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1641",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s2139",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1593",
+   "target": "spleen",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1121",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1728",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1094",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1112",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1933",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1541",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1564",
+   "target": "spleen",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s0230",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s0951",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1184",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1355",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0308",
+   "target": "spleen",
+   "reason": "no slice with target >= 769 px and twin >= 200 px"
+  },
+  {
+   "case_id": "s1725",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s0753",
+   "target": "spleen",
+   "reason": "cut off by the scan's extent"
+  },
+  {
+   "case_id": "s1504",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1357",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1951",
+   "target": "spleen",
+   "reason": "absent"
+  },
+  {
+   "case_id": "s1573",
+   "target": "spleen",
+   "reason": "absent"
+  }
+ ],
+ "cases": [
+  {
+   "key": "s0423_kidney_left_mid_z218_explicit",
+   "case_id": "s0423",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 218,
+   "area_px": 891,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0499_kidney_left_mid_z149_explicit",
+   "case_id": "s0499",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 149,
+   "area_px": 783,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1775_kidney_left_mid_z183_explicit",
+   "case_id": "s1775",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 183,
+   "area_px": 787,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0994_kidney_left_mid_z211_explicit",
+   "case_id": "s0994",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 211,
+   "area_px": 1007,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1152_kidney_left_mid_z146_explicit",
+   "case_id": "s1152",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 146,
+   "area_px": 1056,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0235_kidney_left_mid_z164_explicit",
+   "case_id": "s0235",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 164,
+   "area_px": 832,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1854_kidney_left_mid_z210_explicit",
+   "case_id": "s1854",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 210,
+   "area_px": 786,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0450_kidney_left_mid_z184_explicit",
+   "case_id": "s0450",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 184,
+   "area_px": 920,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0311_kidney_left_mid_z199_explicit",
+   "case_id": "s0311",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 199,
+   "area_px": 898,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0013_kidney_left_mid_z227_explicit",
+   "case_id": "s0013",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 227,
+   "area_px": 835,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0468_kidney_left_mid_z759_explicit",
+   "case_id": "s0468",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 759,
+   "area_px": 983,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1386_kidney_left_mid_z202_explicit",
+   "case_id": "s1386",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 202,
+   "area_px": 827,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s2137_kidney_left_mid_z054_explicit",
+   "case_id": "s2137",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 54,
+   "area_px": 1061,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0236_kidney_left_mid_z208_explicit",
+   "case_id": "s0236",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 208,
+   "area_px": 1010,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1806_kidney_left_mid_z238_explicit",
+   "case_id": "s1806",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 238,
+   "area_px": 846,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0038_kidney_left_mid_z238_explicit",
+   "case_id": "s0038",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 238,
+   "area_px": 820,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1212_kidney_left_mid_z164_explicit",
+   "case_id": "s1212",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 164,
+   "area_px": 846,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1347_kidney_left_mid_z188_explicit",
+   "case_id": "s1347",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 188,
+   "area_px": 1242,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1785_kidney_left_mid_z210_explicit",
+   "case_id": "s1785",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 210,
+   "area_px": 796,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0933_kidney_left_mid_z254_explicit",
+   "case_id": "s0933",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 254,
+   "area_px": 774,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0291_kidney_left_mid_z145_explicit",
+   "case_id": "s0291",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 145,
+   "area_px": 1070,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0687_kidney_left_mid_z187_explicit",
+   "case_id": "s0687",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 187,
+   "area_px": 794,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0029_kidney_left_mid_z205_explicit",
+   "case_id": "s0029",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 205,
+   "area_px": 1172,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0561_kidney_left_mid_z213_explicit",
+   "case_id": "s0561",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 213,
+   "area_px": 842,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s2040_kidney_left_mid_z233_explicit",
+   "case_id": "s2040",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 233,
+   "area_px": 920,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s2123_kidney_left_mid_z068_explicit",
+   "case_id": "s2123",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 68,
+   "area_px": 829,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1377_kidney_left_mid_z202_explicit",
+   "case_id": "s1377",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 202,
+   "area_px": 940,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1322_kidney_left_mid_z216_explicit",
+   "case_id": "s1322",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 216,
+   "area_px": 806,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1276_kidney_left_mid_z203_explicit",
+   "case_id": "s1276",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 203,
+   "area_px": 914,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s2133_kidney_left_mid_z078_explicit",
+   "case_id": "s2133",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 78,
+   "area_px": 828,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0441_kidney_left_mid_z202_explicit",
+   "case_id": "s0441",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 202,
+   "area_px": 873,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0543_kidney_left_mid_z251_explicit",
+   "case_id": "s0543",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 251,
+   "area_px": 2524,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0308_kidney_left_mid_z210_explicit",
+   "case_id": "s0308",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 210,
+   "area_px": 851,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0244_kidney_left_mid_z185_explicit",
+   "case_id": "s0244",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 185,
+   "area_px": 951,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1121_kidney_left_mid_z455_explicit",
+   "case_id": "s1121",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 455,
+   "area_px": 858,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0505_kidney_left_mid_z233_explicit",
+   "case_id": "s0505",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 233,
+   "area_px": 1213,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1943_kidney_left_mid_z200_explicit",
+   "case_id": "s1943",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 200,
+   "area_px": 1476,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s2036_kidney_left_mid_z227_explicit",
+   "case_id": "s2036",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 227,
+   "area_px": 772,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0923_kidney_left_mid_z222_explicit",
+   "case_id": "s0923",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 222,
+   "area_px": 991,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0667_kidney_left_mid_z203_explicit",
+   "case_id": "s0667",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 203,
+   "area_px": 858,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s2119_kidney_left_mid_z058_explicit",
+   "case_id": "s2119",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 58,
+   "area_px": 823,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1174_kidney_left_mid_z218_explicit",
+   "case_id": "s1174",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 218,
+   "area_px": 821,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s1248_kidney_left_mid_z215_explicit",
+   "case_id": "s1248",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 215,
+   "area_px": 848,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0119_kidney_left_mid_z222_explicit",
+   "case_id": "s0119",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_left",
+   "side": "left",
+   "category": "mid",
+   "z": 222,
+   "area_px": 885,
+   "form": "explicit",
+   "query": "the left kidney",
+   "twin": "kidney_right",
+   "twin_query": "the right kidney"
+  },
+  {
+   "key": "s0933_kidney_right_mid_z232_explicit",
+   "case_id": "s0933",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 232,
+   "area_px": 827,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0450_kidney_right_mid_z169_explicit",
+   "case_id": "s0450",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 169,
+   "area_px": 1061,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0119_kidney_right_mid_z238_explicit",
+   "case_id": "s0119",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 238,
+   "area_px": 984,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1240_kidney_right_mid_z084_explicit",
+   "case_id": "s1240",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 84,
+   "area_px": 944,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1386_kidney_right_mid_z221_explicit",
+   "case_id": "s1386",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 221,
+   "area_px": 831,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s2133_kidney_right_mid_z078_explicit",
+   "case_id": "s2133",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 78,
+   "area_px": 918,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0543_kidney_right_mid_z245_explicit",
+   "case_id": "s0543",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 245,
+   "area_px": 1368,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1806_kidney_right_mid_z231_explicit",
+   "case_id": "s1806",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 231,
+   "area_px": 966,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1212_kidney_right_mid_z160_explicit",
+   "case_id": "s1212",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 160,
+   "area_px": 825,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0468_kidney_right_mid_z760_explicit",
+   "case_id": "s0468",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 760,
+   "area_px": 1035,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1176_kidney_right_mid_z059_explicit",
+   "case_id": "s1176",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 59,
+   "area_px": 937,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1249_kidney_right_mid_z194_explicit",
+   "case_id": "s1249",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 194,
+   "area_px": 935,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1121_kidney_right_mid_z444_explicit",
+   "case_id": "s1121",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 444,
+   "area_px": 900,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0994_kidney_right_mid_z221_explicit",
+   "case_id": "s0994",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 221,
+   "area_px": 1026,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0040_kidney_right_mid_z175_explicit",
+   "case_id": "s0040",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 175,
+   "area_px": 796,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1854_kidney_right_mid_z187_explicit",
+   "case_id": "s1854",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 187,
+   "area_px": 1057,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s2036_kidney_right_mid_z216_explicit",
+   "case_id": "s2036",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 216,
+   "area_px": 874,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1174_kidney_right_mid_z227_explicit",
+   "case_id": "s1174",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 227,
+   "area_px": 1000,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1152_kidney_right_mid_z137_explicit",
+   "case_id": "s1152",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 137,
+   "area_px": 1093,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s2123_kidney_right_mid_z075_explicit",
+   "case_id": "s2123",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 75,
+   "area_px": 983,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0441_kidney_right_mid_z199_explicit",
+   "case_id": "s0441",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 199,
+   "area_px": 1067,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0235_kidney_right_mid_z173_explicit",
+   "case_id": "s0235",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 173,
+   "area_px": 864,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1775_kidney_right_mid_z191_explicit",
+   "case_id": "s1775",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 191,
+   "area_px": 817,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0667_kidney_right_mid_z211_explicit",
+   "case_id": "s0667",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 211,
+   "area_px": 851,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0311_kidney_right_mid_z177_explicit",
+   "case_id": "s0311",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 177,
+   "area_px": 914,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s2119_kidney_right_mid_z063_explicit",
+   "case_id": "s2119",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 63,
+   "area_px": 1341,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0029_kidney_right_mid_z205_explicit",
+   "case_id": "s0029",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 205,
+   "area_px": 1210,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1347_kidney_right_mid_z202_explicit",
+   "case_id": "s1347",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 202,
+   "area_px": 1029,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s2137_kidney_right_mid_z062_explicit",
+   "case_id": "s2137",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 62,
+   "area_px": 1077,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0236_kidney_right_mid_z188_explicit",
+   "case_id": "s0236",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 188,
+   "area_px": 867,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1785_kidney_right_mid_z228_explicit",
+   "case_id": "s1785",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 228,
+   "area_px": 833,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1276_kidney_right_mid_z210_explicit",
+   "case_id": "s1276",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 210,
+   "area_px": 896,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s2040_kidney_right_mid_z224_explicit",
+   "case_id": "s2040",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 224,
+   "area_px": 932,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0505_kidney_right_mid_z224_explicit",
+   "case_id": "s0505",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 224,
+   "area_px": 1278,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0687_kidney_right_mid_z179_explicit",
+   "case_id": "s0687",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 179,
+   "area_px": 959,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0923_kidney_right_mid_z201_explicit",
+   "case_id": "s0923",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 201,
+   "area_px": 807,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0038_kidney_right_mid_z215_explicit",
+   "case_id": "s0038",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 215,
+   "area_px": 963,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1322_kidney_right_mid_z220_explicit",
+   "case_id": "s1322",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 220,
+   "area_px": 859,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0423_kidney_right_mid_z204_explicit",
+   "case_id": "s0423",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 204,
+   "area_px": 931,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0244_kidney_right_mid_z186_explicit",
+   "case_id": "s0244",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 186,
+   "area_px": 811,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0291_kidney_right_mid_z135_explicit",
+   "case_id": "s0291",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 135,
+   "area_px": 1029,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0013_kidney_right_mid_z218_explicit",
+   "case_id": "s0013",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 218,
+   "area_px": 856,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s1248_kidney_right_mid_z182_explicit",
+   "case_id": "s1248",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "kidney_right",
+   "side": "right",
+   "category": "mid",
+   "z": 182,
+   "area_px": 794,
+   "form": "explicit",
+   "query": "the right kidney",
+   "twin": "kidney_left",
+   "twin_query": "the left kidney"
+  },
+  {
+   "key": "s0735_lung_upper_lobe_left_mid_z156_explicit",
+   "case_id": "s0735",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 156,
+   "area_px": 3123,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0029_lung_upper_lobe_left_mid_z356_explicit",
+   "case_id": "s0029",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 356,
+   "area_px": 5571,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1152_lung_upper_lobe_left_mid_z303_explicit",
+   "case_id": "s1152",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 303,
+   "area_px": 3645,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0482_lung_upper_lobe_left_mid_z117_explicit",
+   "case_id": "s0482",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 117,
+   "area_px": 2586,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0423_lung_upper_lobe_left_mid_z368_explicit",
+   "case_id": "s0423",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 368,
+   "area_px": 5355,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0543_lung_upper_lobe_left_mid_z413_explicit",
+   "case_id": "s0543",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 413,
+   "area_px": 4345,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1240_lung_upper_lobe_left_mid_z219_explicit",
+   "case_id": "s1240",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 219,
+   "area_px": 3802,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0829_lung_upper_lobe_left_mid_z138_explicit",
+   "case_id": "s0829",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 138,
+   "area_px": 3909,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1248_lung_upper_lobe_left_mid_z327_explicit",
+   "case_id": "s1248",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 327,
+   "area_px": 3663,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1541_lung_upper_lobe_left_mid_z070_explicit",
+   "case_id": "s1541",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 70,
+   "area_px": 1013,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1436_lung_upper_lobe_left_mid_z122_explicit",
+   "case_id": "s1436",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 122,
+   "area_px": 1514,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1119_lung_upper_lobe_left_mid_z165_explicit",
+   "case_id": "s1119",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 165,
+   "area_px": 4222,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0994_lung_upper_lobe_left_mid_z365_explicit",
+   "case_id": "s0994",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 365,
+   "area_px": 3874,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1249_lung_upper_lobe_left_mid_z373_explicit",
+   "case_id": "s1249",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 373,
+   "area_px": 4054,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0802_lung_upper_lobe_left_mid_z110_explicit",
+   "case_id": "s0802",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 110,
+   "area_px": 4366,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1827_lung_upper_lobe_left_mid_z084_explicit",
+   "case_id": "s1827",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 84,
+   "area_px": 964,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0459_lung_upper_lobe_left_mid_z153_explicit",
+   "case_id": "s0459",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 153,
+   "area_px": 4405,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1631_lung_upper_lobe_left_mid_z099_explicit",
+   "case_id": "s1631",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 99,
+   "area_px": 1682,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1174_lung_upper_lobe_left_mid_z399_explicit",
+   "case_id": "s1174",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 399,
+   "area_px": 5964,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0753_lung_upper_lobe_left_mid_z121_explicit",
+   "case_id": "s0753",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 121,
+   "area_px": 5166,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0470_lung_upper_lobe_left_mid_z154_explicit",
+   "case_id": "s0470",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 154,
+   "area_px": 4114,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1094_lung_upper_lobe_left_mid_z110_explicit",
+   "case_id": "s1094",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 110,
+   "area_px": 3258,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0040_lung_upper_lobe_left_mid_z355_explicit",
+   "case_id": "s0040",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 355,
+   "area_px": 5100,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0499_lung_upper_lobe_left_mid_z305_explicit",
+   "case_id": "s0499",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 305,
+   "area_px": 3905,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0667_lung_upper_lobe_left_mid_z375_explicit",
+   "case_id": "s0667",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 375,
+   "area_px": 3912,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0561_lung_upper_lobe_left_mid_z348_explicit",
+   "case_id": "s0561",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 348,
+   "area_px": 3686,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0923_lung_upper_lobe_left_mid_z373_explicit",
+   "case_id": "s0923",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 373,
+   "area_px": 3664,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s2016_lung_upper_lobe_left_mid_z110_explicit",
+   "case_id": "s2016",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 110,
+   "area_px": 1186,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1323_lung_upper_lobe_left_mid_z119_explicit",
+   "case_id": "s1323",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 119,
+   "area_px": 5071,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1176_lung_upper_lobe_left_mid_z201_explicit",
+   "case_id": "s1176",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 201,
+   "area_px": 3747,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1455_lung_upper_lobe_left_mid_z436_explicit",
+   "case_id": "s1455",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 436,
+   "area_px": 1406,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1997_lung_upper_lobe_left_mid_z170_explicit",
+   "case_id": "s1997",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 170,
+   "area_px": 3950,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0933_lung_upper_lobe_left_mid_z402_explicit",
+   "case_id": "s0933",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 402,
+   "area_px": 4452,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0687_lung_upper_lobe_left_mid_z332_explicit",
+   "case_id": "s0687",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 332,
+   "area_px": 3123,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1276_lung_upper_lobe_left_mid_z365_explicit",
+   "case_id": "s1276",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 365,
+   "area_px": 3999,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1762_lung_upper_lobe_left_mid_z198_explicit",
+   "case_id": "s1762",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 198,
+   "area_px": 802,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s1773_lung_upper_lobe_left_mid_z065_explicit",
+   "case_id": "s1773",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 65,
+   "area_px": 1018,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0440_lung_upper_lobe_left_mid_z357_explicit",
+   "case_id": "s0440",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 357,
+   "area_px": 3466,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0230_lung_upper_lobe_left_mid_z149_explicit",
+   "case_id": "s0230",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_left",
+   "side": "left",
+   "category": "mid",
+   "z": 149,
+   "area_px": 1975,
+   "form": "explicit",
+   "query": "the upper lobe of the left lung",
+   "twin": "lung_upper_lobe_right",
+   "twin_query": "the upper lobe of the right lung"
+  },
+  {
+   "key": "s0994_lung_upper_lobe_right_mid_z369_explicit",
+   "case_id": "s0994",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 369,
+   "area_px": 4257,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0735_lung_upper_lobe_right_mid_z160_explicit",
+   "case_id": "s0735",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 160,
+   "area_px": 3537,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0040_lung_upper_lobe_right_mid_z356_explicit",
+   "case_id": "s0040",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 356,
+   "area_px": 5658,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1094_lung_upper_lobe_right_mid_z114_explicit",
+   "case_id": "s1094",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 114,
+   "area_px": 4118,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0753_lung_upper_lobe_right_mid_z125_explicit",
+   "case_id": "s0753",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 125,
+   "area_px": 6577,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0829_lung_upper_lobe_right_mid_z142_explicit",
+   "case_id": "s0829",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 142,
+   "area_px": 5462,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0923_lung_upper_lobe_right_mid_z374_explicit",
+   "case_id": "s0923",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 374,
+   "area_px": 4300,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1276_lung_upper_lobe_right_mid_z364_explicit",
+   "case_id": "s1276",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 364,
+   "area_px": 2566,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0423_lung_upper_lobe_right_mid_z368_explicit",
+   "case_id": "s0423",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 368,
+   "area_px": 6890,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1455_lung_upper_lobe_right_mid_z433_explicit",
+   "case_id": "s1455",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 433,
+   "area_px": 961,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0029_lung_upper_lobe_right_mid_z358_explicit",
+   "case_id": "s0029",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 358,
+   "area_px": 5667,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0561_lung_upper_lobe_right_mid_z353_explicit",
+   "case_id": "s0561",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 353,
+   "area_px": 4845,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0933_lung_upper_lobe_right_mid_z404_explicit",
+   "case_id": "s0933",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 404,
+   "area_px": 4631,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1240_lung_upper_lobe_right_mid_z221_explicit",
+   "case_id": "s1240",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 221,
+   "area_px": 5124,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0802_lung_upper_lobe_right_mid_z114_explicit",
+   "case_id": "s0802",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 114,
+   "area_px": 4928,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1174_lung_upper_lobe_right_mid_z401_explicit",
+   "case_id": "s1174",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 401,
+   "area_px": 6127,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1249_lung_upper_lobe_right_mid_z378_explicit",
+   "case_id": "s1249",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 378,
+   "area_px": 4773,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1762_lung_upper_lobe_right_mid_z195_explicit",
+   "case_id": "s1762",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 195,
+   "area_px": 851,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0687_lung_upper_lobe_right_mid_z336_explicit",
+   "case_id": "s0687",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 336,
+   "area_px": 3875,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0667_lung_upper_lobe_right_mid_z380_explicit",
+   "case_id": "s0667",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 380,
+   "area_px": 4487,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1631_lung_upper_lobe_right_mid_z101_explicit",
+   "case_id": "s1631",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 101,
+   "area_px": 2659,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0470_lung_upper_lobe_right_mid_z157_explicit",
+   "case_id": "s0470",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 157,
+   "area_px": 5207,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1176_lung_upper_lobe_right_mid_z201_explicit",
+   "case_id": "s1176",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 201,
+   "area_px": 4212,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1119_lung_upper_lobe_right_mid_z166_explicit",
+   "case_id": "s1119",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 166,
+   "area_px": 5641,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1323_lung_upper_lobe_right_mid_z119_explicit",
+   "case_id": "s1323",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 119,
+   "area_px": 5982,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1436_lung_upper_lobe_right_mid_z127_explicit",
+   "case_id": "s1436",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 127,
+   "area_px": 1953,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1152_lung_upper_lobe_right_mid_z304_explicit",
+   "case_id": "s1152",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 304,
+   "area_px": 4215,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0482_lung_upper_lobe_right_mid_z124_explicit",
+   "case_id": "s0482",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 124,
+   "area_px": 2619,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1248_lung_upper_lobe_right_mid_z320_explicit",
+   "case_id": "s1248",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 320,
+   "area_px": 3441,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1827_lung_upper_lobe_right_mid_z082_explicit",
+   "case_id": "s1827",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 82,
+   "area_px": 1304,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0543_lung_upper_lobe_right_mid_z413_explicit",
+   "case_id": "s0543",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 413,
+   "area_px": 5314,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0499_lung_upper_lobe_right_mid_z306_explicit",
+   "case_id": "s0499",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 306,
+   "area_px": 4303,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1773_lung_upper_lobe_right_mid_z063_explicit",
+   "case_id": "s1773",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 63,
+   "area_px": 1395,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0459_lung_upper_lobe_right_mid_z158_explicit",
+   "case_id": "s0459",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 158,
+   "area_px": 5425,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1997_lung_upper_lobe_right_mid_z170_explicit",
+   "case_id": "s1997",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 170,
+   "area_px": 4490,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s2016_lung_upper_lobe_right_mid_z110_explicit",
+   "case_id": "s2016",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 110,
+   "area_px": 1600,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s1541_lung_upper_lobe_right_mid_z070_explicit",
+   "case_id": "s1541",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 70,
+   "area_px": 1293,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0440_lung_upper_lobe_right_mid_z360_explicit",
+   "case_id": "s0440",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 360,
+   "area_px": 4217,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0230_lung_upper_lobe_right_mid_z155_explicit",
+   "case_id": "s0230",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "lung_upper_lobe_right",
+   "side": "right",
+   "category": "mid",
+   "z": 155,
+   "area_px": 3360,
+   "form": "explicit",
+   "query": "the upper lobe of the right lung",
+   "twin": "lung_upper_lobe_left",
+   "twin_query": "the upper lobe of the left lung"
+  },
+  {
+   "key": "s0244_liver_mid_z235_explicit",
+   "case_id": "s0244",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 235,
+   "area_px": 6985,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0994_liver_mid_z268_explicit",
+   "case_id": "s0994",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 268,
+   "area_px": 9007,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1446_liver_mid_z161_explicit",
+   "case_id": "s1446",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 161,
+   "area_px": 4033,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0543_liver_mid_z307_explicit",
+   "case_id": "s0543",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 307,
+   "area_px": 9287,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0561_liver_mid_z236_explicit",
+   "case_id": "s0561",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 236,
+   "area_px": 7366,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0667_liver_mid_z260_explicit",
+   "case_id": "s0667",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 260,
+   "area_px": 7624,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s2119_liver_mid_z108_explicit",
+   "case_id": "s2119",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 108,
+   "area_px": 8383,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s2040_liver_mid_z273_explicit",
+   "case_id": "s2040",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 273,
+   "area_px": 9342,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1943_liver_mid_z243_explicit",
+   "case_id": "s1943",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 243,
+   "area_px": 7360,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1386_liver_mid_z260_explicit",
+   "case_id": "s1386",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 260,
+   "area_px": 5820,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1347_liver_mid_z228_explicit",
+   "case_id": "s1347",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 228,
+   "area_px": 5452,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1240_liver_mid_z086_explicit",
+   "case_id": "s1240",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 86,
+   "area_px": 5666,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1593_liver_mid_z134_explicit",
+   "case_id": "s1593",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 134,
+   "area_px": 2840,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1248_liver_mid_z244_explicit",
+   "case_id": "s1248",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 244,
+   "area_px": 7504,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0933_liver_mid_z283_explicit",
+   "case_id": "s0933",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 283,
+   "area_px": 7676,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0038_liver_mid_z257_explicit",
+   "case_id": "s0038",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 257,
+   "area_px": 5141,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0687_liver_mid_z216_explicit",
+   "case_id": "s0687",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 216,
+   "area_px": 6836,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0505_liver_mid_z289_explicit",
+   "case_id": "s0505",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 289,
+   "area_px": 12151,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s2073_liver_mid_z228_explicit",
+   "case_id": "s2073",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 228,
+   "area_px": 6512,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1249_liver_mid_z268_explicit",
+   "case_id": "s1249",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 268,
+   "area_px": 7688,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0923_liver_mid_z248_explicit",
+   "case_id": "s0923",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 248,
+   "area_px": 7839,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1564_liver_mid_z167_explicit",
+   "case_id": "s1564",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 167,
+   "area_px": 4267,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s2137_liver_mid_z115_explicit",
+   "case_id": "s2137",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 115,
+   "area_px": 6746,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0029_liver_mid_z237_explicit",
+   "case_id": "s0029",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 237,
+   "area_px": 9491,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0423_liver_mid_z240_explicit",
+   "case_id": "s0423",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 240,
+   "area_px": 7793,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0440_liver_mid_z239_explicit",
+   "case_id": "s0440",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 239,
+   "area_px": 5777,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0441_liver_mid_z229_explicit",
+   "case_id": "s0441",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 229,
+   "area_px": 6607,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0013_liver_mid_z251_explicit",
+   "case_id": "s0013",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 251,
+   "area_px": 6689,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1775_liver_mid_z219_explicit",
+   "case_id": "s1775",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 219,
+   "area_px": 4927,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1834_liver_mid_z246_explicit",
+   "case_id": "s1834",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 246,
+   "area_px": 7316,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1377_liver_mid_z224_explicit",
+   "case_id": "s1377",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 224,
+   "area_px": 5207,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0311_liver_mid_z239_explicit",
+   "case_id": "s0311",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 239,
+   "area_px": 9615,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1542_liver_mid_z166_explicit",
+   "case_id": "s1542",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 166,
+   "area_px": 4202,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s2133_liver_mid_z100_explicit",
+   "case_id": "s2133",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 100,
+   "area_px": 3935,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0499_liver_mid_z185_explicit",
+   "case_id": "s0499",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 185,
+   "area_px": 7021,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0735_liver_mid_z030_explicit",
+   "case_id": "s0735",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 30,
+   "area_px": 5354,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1174_liver_mid_z260_explicit",
+   "case_id": "s1174",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 260,
+   "area_px": 5983,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1212_liver_mid_z199_explicit",
+   "case_id": "s1212",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 199,
+   "area_px": 6484,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1531_liver_mid_z168_explicit",
+   "case_id": "s1531",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 168,
+   "area_px": 4330,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0236_liver_mid_z254_explicit",
+   "case_id": "s0236",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 254,
+   "area_px": 8465,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1455_liver_mid_z345_explicit",
+   "case_id": "s1455",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 345,
+   "area_px": 4369,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s2036_liver_mid_z274_explicit",
+   "case_id": "s2036",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 274,
+   "area_px": 7791,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1785_liver_mid_z243_explicit",
+   "case_id": "s1785",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 243,
+   "area_px": 7005,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1276_liver_mid_z248_explicit",
+   "case_id": "s1276",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 248,
+   "area_px": 7361,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0235_liver_mid_z188_explicit",
+   "case_id": "s0235",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 188,
+   "area_px": 6644,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1854_liver_mid_z246_explicit",
+   "case_id": "s1854",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 246,
+   "area_px": 5230,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0291_liver_mid_z193_explicit",
+   "case_id": "s0291",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 193,
+   "area_px": 8196,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1806_liver_mid_z256_explicit",
+   "case_id": "s1806",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 256,
+   "area_px": 7191,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0119_liver_mid_z256_explicit",
+   "case_id": "s0119",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 256,
+   "area_px": 7395,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s0040_liver_mid_z227_explicit",
+   "case_id": "s0040",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 227,
+   "area_px": 5479,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1997_liver_mid_z066_explicit",
+   "case_id": "s1997",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 66,
+   "area_px": 7237,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1152_liver_mid_z204_explicit",
+   "case_id": "s1152",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 204,
+   "area_px": 8299,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1176_liver_mid_z077_explicit",
+   "case_id": "s1176",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 77,
+   "area_px": 6198,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1322_liver_mid_z241_explicit",
+   "case_id": "s1322",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "liver",
+   "side": null,
+   "category": "mid",
+   "z": 241,
+   "area_px": 7593,
+   "form": "explicit",
+   "query": "the liver",
+   "twin": "spleen",
+   "twin_query": "the spleen"
+  },
+  {
+   "key": "s1174_spleen_mid_z254_explicit",
+   "case_id": "s1174",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 254,
+   "area_px": 2313,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0923_spleen_mid_z248_explicit",
+   "case_id": "s0923",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 248,
+   "area_px": 1634,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s2040_spleen_mid_z275_explicit",
+   "case_id": "s2040",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 275,
+   "area_px": 1486,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0543_spleen_mid_z309_explicit",
+   "case_id": "s0543",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 309,
+   "area_px": 2471,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0499_spleen_mid_z185_explicit",
+   "case_id": "s0499",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 185,
+   "area_px": 1648,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1446_spleen_mid_z167_explicit",
+   "case_id": "s1446",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 167,
+   "area_px": 1161,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1212_spleen_mid_z199_explicit",
+   "case_id": "s1212",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 199,
+   "area_px": 932,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1834_spleen_mid_z247_explicit",
+   "case_id": "s1834",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 247,
+   "area_px": 3020,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0994_spleen_mid_z263_explicit",
+   "case_id": "s0994",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 263,
+   "area_px": 2671,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0013_spleen_mid_z254_explicit",
+   "case_id": "s0013",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 254,
+   "area_px": 1525,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0235_spleen_mid_z188_explicit",
+   "case_id": "s0235",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 188,
+   "area_px": 1779,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1531_spleen_mid_z173_explicit",
+   "case_id": "s1531",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 173,
+   "area_px": 961,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s2119_spleen_mid_z110_explicit",
+   "case_id": "s2119",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 110,
+   "area_px": 2438,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s2137_spleen_mid_z115_explicit",
+   "case_id": "s2137",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 115,
+   "area_px": 2515,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1096_spleen_mid_z032_explicit",
+   "case_id": "s1096",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 32,
+   "area_px": 1857,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1806_spleen_mid_z255_explicit",
+   "case_id": "s1806",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 255,
+   "area_px": 3724,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1176_spleen_mid_z077_explicit",
+   "case_id": "s1176",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 77,
+   "area_px": 3779,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0291_spleen_mid_z193_explicit",
+   "case_id": "s0291",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 193,
+   "area_px": 1042,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s2133_spleen_mid_z100_explicit",
+   "case_id": "s2133",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 100,
+   "area_px": 1548,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s2036_spleen_mid_z275_explicit",
+   "case_id": "s2036",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 275,
+   "area_px": 2115,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1347_spleen_mid_z228_explicit",
+   "case_id": "s1347",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 228,
+   "area_px": 1507,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1436_spleen_mid_z040_explicit",
+   "case_id": "s1436",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 40,
+   "area_px": 953,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1249_spleen_mid_z267_explicit",
+   "case_id": "s1249",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 267,
+   "area_px": 1488,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0040_spleen_mid_z232_explicit",
+   "case_id": "s0040",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 232,
+   "area_px": 919,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0933_spleen_mid_z283_explicit",
+   "case_id": "s0933",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 283,
+   "area_px": 1552,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0029_spleen_mid_z241_explicit",
+   "case_id": "s0029",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 241,
+   "area_px": 2028,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0561_spleen_mid_z239_explicit",
+   "case_id": "s0561",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 239,
+   "area_px": 1418,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1775_spleen_mid_z217_explicit",
+   "case_id": "s1775",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 217,
+   "area_px": 3386,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1248_spleen_mid_z250_explicit",
+   "case_id": "s1248",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 250,
+   "area_px": 1642,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0440_spleen_mid_z242_explicit",
+   "case_id": "s0440",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 242,
+   "area_px": 1416,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1240_spleen_mid_z085_explicit",
+   "case_id": "s1240",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 85,
+   "area_px": 2415,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s2060_spleen_mid_z238_explicit",
+   "case_id": "s2060",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 238,
+   "area_px": 1815,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1386_spleen_mid_z262_explicit",
+   "case_id": "s1386",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 262,
+   "area_px": 2069,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0735_spleen_mid_z030_explicit",
+   "case_id": "s0735",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 30,
+   "area_px": 1182,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1377_spleen_mid_z227_explicit",
+   "case_id": "s1377",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 227,
+   "area_px": 1129,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1785_spleen_mid_z244_explicit",
+   "case_id": "s1785",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 244,
+   "area_px": 3470,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1119_spleen_mid_z057_explicit",
+   "case_id": "s1119",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 57,
+   "area_px": 2044,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s2073_spleen_mid_z231_explicit",
+   "case_id": "s2073",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 231,
+   "area_px": 947,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1854_spleen_mid_z245_explicit",
+   "case_id": "s1854",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 245,
+   "area_px": 1642,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0244_spleen_mid_z236_explicit",
+   "case_id": "s0244",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 236,
+   "area_px": 1647,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0236_spleen_mid_z255_explicit",
+   "case_id": "s0236",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 255,
+   "area_px": 1585,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s2123_spleen_mid_z098_explicit",
+   "case_id": "s2123",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 98,
+   "area_px": 2306,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1455_spleen_mid_z347_explicit",
+   "case_id": "s1455",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 347,
+   "area_px": 951,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0441_spleen_mid_z229_explicit",
+   "case_id": "s0441",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 229,
+   "area_px": 2664,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1322_spleen_mid_z243_explicit",
+   "case_id": "s1322",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 243,
+   "area_px": 1706,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0038_spleen_mid_z258_explicit",
+   "case_id": "s0038",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 258,
+   "area_px": 1776,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1276_spleen_mid_z243_explicit",
+   "case_id": "s1276",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 243,
+   "area_px": 3170,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0311_spleen_mid_z242_explicit",
+   "case_id": "s0311",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 242,
+   "area_px": 1806,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0505_spleen_mid_z292_explicit",
+   "case_id": "s0505",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 292,
+   "area_px": 1956,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1997_spleen_mid_z073_explicit",
+   "case_id": "s1997",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 73,
+   "area_px": 1186,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0667_spleen_mid_z262_explicit",
+   "case_id": "s0667",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 262,
+   "area_px": 1264,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1943_spleen_mid_z246_explicit",
+   "case_id": "s1943",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 246,
+   "area_px": 1340,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s1152_spleen_mid_z207_explicit",
+   "case_id": "s1152",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 207,
+   "area_px": 1951,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0687_spleen_mid_z222_explicit",
+   "case_id": "s0687",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 222,
+   "area_px": 1160,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0423_spleen_mid_z242_explicit",
+   "case_id": "s0423",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 242,
+   "area_px": 1356,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  },
+  {
+   "key": "s0119_spleen_mid_z258_explicit",
+   "case_id": "s0119",
+   "domain": "totalseg",
+   "split": "test",
+   "target": "spleen",
+   "side": null,
+   "category": "mid",
+   "z": 258,
+   "area_px": 2330,
+   "form": "explicit",
+   "query": "the spleen",
+   "twin": "liver",
+   "twin_query": "the liver"
+  }
+ ]
+}

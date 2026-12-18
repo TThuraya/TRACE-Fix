@@ -1,0 +1,4159 @@
+{
+ "seed": 20261033,
+ "p": 20,
+ "split": "dev_b",
+ "rejected": 85,
+ "slices": [
+  {
+   "key": "s0003_z026",
+   "case_id": "s0003",
+   "z": 26,
+   "drawn_for": "thyroid_gland",
+   "fold": "val"
+  },
+  {
+   "key": "s0003_z035",
+   "case_id": "s0003",
+   "z": 35,
+   "drawn_for": "thyroid_gland",
+   "fold": "val"
+  },
+  {
+   "key": "s0011_z227",
+   "case_id": "s0011",
+   "z": 227,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0011_z229",
+   "case_id": "s0011",
+   "z": 229,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0022_z176",
+   "case_id": "s0022",
+   "z": 176,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0022_z178",
+   "case_id": "s0022",
+   "z": 178,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0024_z278",
+   "case_id": "s0024",
+   "z": 278,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0024_z284",
+   "case_id": "s0024",
+   "z": 284,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0036_z046",
+   "case_id": "s0036",
+   "z": 46,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0036_z049",
+   "case_id": "s0036",
+   "z": 49,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0065_z150",
+   "case_id": "s0065",
+   "z": 150,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0065_z154",
+   "case_id": "s0065",
+   "z": 154,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0067_z117",
+   "case_id": "s0067",
+   "z": 117,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0067_z120",
+   "case_id": "s0067",
+   "z": 120,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0069_z042",
+   "case_id": "s0069",
+   "z": 42,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0069_z046",
+   "case_id": "s0069",
+   "z": 46,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0069_z056",
+   "case_id": "s0069",
+   "z": 56,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0069_z062",
+   "case_id": "s0069",
+   "z": 62,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0069_z083",
+   "case_id": "s0069",
+   "z": 83,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0069_z084",
+   "case_id": "s0069",
+   "z": 84,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0077_z182",
+   "case_id": "s0077",
+   "z": 182,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s0077_z208",
+   "case_id": "s0077",
+   "z": 208,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s0078_z181",
+   "case_id": "s0078",
+   "z": 181,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0078_z187",
+   "case_id": "s0078",
+   "z": 187,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0078_z189",
+   "case_id": "s0078",
+   "z": 189,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0078_z193",
+   "case_id": "s0078",
+   "z": 193,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0080_z041",
+   "case_id": "s0080",
+   "z": 41,
+   "drawn_for": "spleen",
+   "fold": "val"
+  },
+  {
+   "key": "s0080_z057",
+   "case_id": "s0080",
+   "z": 57,
+   "drawn_for": "spleen",
+   "fold": "val"
+  },
+  {
+   "key": "s0091_z404",
+   "case_id": "s0091",
+   "z": 404,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0091_z409",
+   "case_id": "s0091",
+   "z": 409,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0098_z169",
+   "case_id": "s0098",
+   "z": 169,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s0098_z170",
+   "case_id": "s0098",
+   "z": 170,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0098_z173",
+   "case_id": "s0098",
+   "z": 173,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0098_z205",
+   "case_id": "s0098",
+   "z": 205,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s0102_z087",
+   "case_id": "s0102",
+   "z": 87,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0102_z088",
+   "case_id": "s0102",
+   "z": 88,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0106_z079",
+   "case_id": "s0106",
+   "z": 79,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0106_z084",
+   "case_id": "s0106",
+   "z": 84,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0106_z101",
+   "case_id": "s0106",
+   "z": 101,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0106_z110",
+   "case_id": "s0106",
+   "z": 110,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0107_z203",
+   "case_id": "s0107",
+   "z": 203,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0107_z205",
+   "case_id": "s0107",
+   "z": 205,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0107_z208",
+   "case_id": "s0107",
+   "z": 208,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0107_z236",
+   "case_id": "s0107",
+   "z": 236,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0111_z013",
+   "case_id": "s0111",
+   "z": 13,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0111_z015",
+   "case_id": "s0111",
+   "z": 15,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0111_z018",
+   "case_id": "s0111",
+   "z": 18,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0111_z021",
+   "case_id": "s0111",
+   "z": 21,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0120_z235",
+   "case_id": "s0120",
+   "z": 235,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0120_z243",
+   "case_id": "s0120",
+   "z": 243,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0120_z248",
+   "case_id": "s0120",
+   "z": 248,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0120_z268",
+   "case_id": "s0120",
+   "z": 268,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0124_z050",
+   "case_id": "s0124",
+   "z": 50,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0124_z058",
+   "case_id": "s0124",
+   "z": 58,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0124_z206",
+   "case_id": "s0124",
+   "z": 206,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0124_z211",
+   "case_id": "s0124",
+   "z": 211,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0124_z218",
+   "case_id": "s0124",
+   "z": 218,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0124_z240",
+   "case_id": "s0124",
+   "z": 240,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0138_z126",
+   "case_id": "s0138",
+   "z": 126,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0138_z156",
+   "case_id": "s0138",
+   "z": 156,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0147_z177",
+   "case_id": "s0147",
+   "z": 177,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0147_z205",
+   "case_id": "s0147",
+   "z": 205,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0147_z210",
+   "case_id": "s0147",
+   "z": 210,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0147_z220",
+   "case_id": "s0147",
+   "z": 220,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0147_z235",
+   "case_id": "s0147",
+   "z": 235,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0147_z239",
+   "case_id": "s0147",
+   "z": 239,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0157_z177",
+   "case_id": "s0157",
+   "z": 177,
+   "drawn_for": "gallbladder",
+   "fold": "val"
+  },
+  {
+   "key": "s0157_z181",
+   "case_id": "s0157",
+   "z": 181,
+   "drawn_for": "gallbladder",
+   "fold": "val"
+  },
+  {
+   "key": "s0157_z206",
+   "case_id": "s0157",
+   "z": 206,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0157_z207",
+   "case_id": "s0157",
+   "z": 207,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0158_z145",
+   "case_id": "s0158",
+   "z": 145,
+   "drawn_for": "kidney_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0158_z159",
+   "case_id": "s0158",
+   "z": 159,
+   "drawn_for": "kidney_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0158_z176",
+   "case_id": "s0158",
+   "z": 176,
+   "drawn_for": "kidney_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0158_z186",
+   "case_id": "s0158",
+   "z": 186,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s0158_z192",
+   "case_id": "s0158",
+   "z": 192,
+   "drawn_for": "kidney_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0158_z207",
+   "case_id": "s0158",
+   "z": 207,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s0162_z095",
+   "case_id": "s0162",
+   "z": 95,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0162_z117",
+   "case_id": "s0162",
+   "z": 117,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0166_z231",
+   "case_id": "s0166",
+   "z": 231,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0166_z233",
+   "case_id": "s0166",
+   "z": 233,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0183_z179",
+   "case_id": "s0183",
+   "z": 179,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0183_z183",
+   "case_id": "s0183",
+   "z": 183,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0183_z248",
+   "case_id": "s0183",
+   "z": 248,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0183_z253",
+   "case_id": "s0183",
+   "z": 253,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0188_z070",
+   "case_id": "s0188",
+   "z": 70,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0188_z073",
+   "case_id": "s0188",
+   "z": 73,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0188_z179",
+   "case_id": "s0188",
+   "z": 179,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0188_z191",
+   "case_id": "s0188",
+   "z": 191,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0192_z046",
+   "case_id": "s0192",
+   "z": 46,
+   "drawn_for": "urinary_bladder",
+   "fold": "val"
+  },
+  {
+   "key": "s0192_z057",
+   "case_id": "s0192",
+   "z": 57,
+   "drawn_for": "urinary_bladder",
+   "fold": "val"
+  },
+  {
+   "key": "s0194_z186",
+   "case_id": "s0194",
+   "z": 186,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0194_z211",
+   "case_id": "s0194",
+   "z": 211,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0197_z176",
+   "case_id": "s0197",
+   "z": 176,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0197_z204",
+   "case_id": "s0197",
+   "z": 204,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0210_z156",
+   "case_id": "s0210",
+   "z": 156,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0210_z172",
+   "case_id": "s0210",
+   "z": 172,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0212_z206",
+   "case_id": "s0212",
+   "z": 206,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s0212_z224",
+   "case_id": "s0212",
+   "z": 224,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s0232_z220",
+   "case_id": "s0232",
+   "z": 220,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0232_z242",
+   "case_id": "s0232",
+   "z": 242,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0253_z017",
+   "case_id": "s0253",
+   "z": 17,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0253_z028",
+   "case_id": "s0253",
+   "z": 28,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0255_z225",
+   "case_id": "s0255",
+   "z": 225,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0255_z227",
+   "case_id": "s0255",
+   "z": 227,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0258_z025",
+   "case_id": "s0258",
+   "z": 25,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0258_z047",
+   "case_id": "s0258",
+   "z": 47,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0259_z048",
+   "case_id": "s0259",
+   "z": 48,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0259_z050",
+   "case_id": "s0259",
+   "z": 50,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0259_z052",
+   "case_id": "s0259",
+   "z": 52,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0259_z059",
+   "case_id": "s0259",
+   "z": 59,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0286_z071",
+   "case_id": "s0286",
+   "z": 71,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0286_z115",
+   "case_id": "s0286",
+   "z": 115,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0293_z236",
+   "case_id": "s0293",
+   "z": 236,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0293_z243",
+   "case_id": "s0293",
+   "z": 243,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0320_z051",
+   "case_id": "s0320",
+   "z": 51,
+   "drawn_for": "urinary_bladder",
+   "fold": "val"
+  },
+  {
+   "key": "s0320_z058",
+   "case_id": "s0320",
+   "z": 58,
+   "drawn_for": "urinary_bladder",
+   "fold": "val"
+  },
+  {
+   "key": "s0327_z228",
+   "case_id": "s0327",
+   "z": 228,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0327_z233",
+   "case_id": "s0327",
+   "z": 233,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s0327_z242",
+   "case_id": "s0327",
+   "z": 242,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0327_z243",
+   "case_id": "s0327",
+   "z": 243,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s0327_z254",
+   "case_id": "s0327",
+   "z": 254,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0327_z323",
+   "case_id": "s0327",
+   "z": 323,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0327_z374",
+   "case_id": "s0327",
+   "z": 374,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0332_z246",
+   "case_id": "s0332",
+   "z": 246,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0332_z258",
+   "case_id": "s0332",
+   "z": 258,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0332_z401",
+   "case_id": "s0332",
+   "z": 401,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0332_z411",
+   "case_id": "s0332",
+   "z": 411,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0341_z183",
+   "case_id": "s0341",
+   "z": 183,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0341_z191",
+   "case_id": "s0341",
+   "z": 191,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0344_z064",
+   "case_id": "s0344",
+   "z": 64,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0344_z074",
+   "case_id": "s0344",
+   "z": 74,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0345_z430",
+   "case_id": "s0345",
+   "z": 430,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0345_z438",
+   "case_id": "s0345",
+   "z": 438,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0369_z339",
+   "case_id": "s0369",
+   "z": 339,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0369_z378",
+   "case_id": "s0369",
+   "z": 378,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0372_z201",
+   "case_id": "s0372",
+   "z": 201,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0372_z226",
+   "case_id": "s0372",
+   "z": 226,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0379_z035",
+   "case_id": "s0379",
+   "z": 35,
+   "drawn_for": "thyroid_gland",
+   "fold": "val"
+  },
+  {
+   "key": "s0379_z041",
+   "case_id": "s0379",
+   "z": 41,
+   "drawn_for": "thyroid_gland",
+   "fold": "val"
+  },
+  {
+   "key": "s0398_z100",
+   "case_id": "s0398",
+   "z": 100,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0398_z140",
+   "case_id": "s0398",
+   "z": 140,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0401_z205",
+   "case_id": "s0401",
+   "z": 205,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0401_z232",
+   "case_id": "s0401",
+   "z": 232,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0401_z233",
+   "case_id": "s0401",
+   "z": 233,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0401_z235",
+   "case_id": "s0401",
+   "z": 235,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0403_z213",
+   "case_id": "s0403",
+   "z": 213,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0403_z239",
+   "case_id": "s0403",
+   "z": 239,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0408_z173",
+   "case_id": "s0408",
+   "z": 173,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0408_z187",
+   "case_id": "s0408",
+   "z": 187,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0408_z203",
+   "case_id": "s0408",
+   "z": 203,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0408_z210",
+   "case_id": "s0408",
+   "z": 210,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0429_z208",
+   "case_id": "s0429",
+   "z": 208,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0429_z241",
+   "case_id": "s0429",
+   "z": 241,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0445_z023",
+   "case_id": "s0445",
+   "z": 23,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0445_z045",
+   "case_id": "s0445",
+   "z": 45,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0462_z113",
+   "case_id": "s0462",
+   "z": 113,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0462_z125",
+   "case_id": "s0462",
+   "z": 125,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0462_z131",
+   "case_id": "s0462",
+   "z": 131,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0462_z151",
+   "case_id": "s0462",
+   "z": 151,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0462_z223",
+   "case_id": "s0462",
+   "z": 223,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0462_z252",
+   "case_id": "s0462",
+   "z": 252,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0477_z310",
+   "case_id": "s0477",
+   "z": 310,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0477_z334",
+   "case_id": "s0477",
+   "z": 334,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0507_z064",
+   "case_id": "s0507",
+   "z": 64,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0507_z074",
+   "case_id": "s0507",
+   "z": 74,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0507_z175",
+   "case_id": "s0507",
+   "z": 175,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0507_z184",
+   "case_id": "s0507",
+   "z": 184,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0507_z369",
+   "case_id": "s0507",
+   "z": 369,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0507_z394",
+   "case_id": "s0507",
+   "z": 394,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0519_z056",
+   "case_id": "s0519",
+   "z": 56,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0519_z063",
+   "case_id": "s0519",
+   "z": 63,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0541_z237",
+   "case_id": "s0541",
+   "z": 237,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s0541_z240",
+   "case_id": "s0541",
+   "z": 240,
+   "drawn_for": "spleen",
+   "fold": "val"
+  },
+  {
+   "key": "s0541_z253",
+   "case_id": "s0541",
+   "z": 253,
+   "drawn_for": "spleen",
+   "fold": "val"
+  },
+  {
+   "key": "s0541_z255",
+   "case_id": "s0541",
+   "z": 255,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s0553_z212",
+   "case_id": "s0553",
+   "z": 212,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s0553_z240",
+   "case_id": "s0553",
+   "z": 240,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s0553_z318",
+   "case_id": "s0553",
+   "z": 318,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0553_z351",
+   "case_id": "s0553",
+   "z": 351,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0556_z051",
+   "case_id": "s0556",
+   "z": 51,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0556_z071",
+   "case_id": "s0556",
+   "z": 71,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0556_z227",
+   "case_id": "s0556",
+   "z": 227,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0556_z253",
+   "case_id": "s0556",
+   "z": 253,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0563_z029",
+   "case_id": "s0563",
+   "z": 29,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0563_z035",
+   "case_id": "s0563",
+   "z": 35,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0566_z241",
+   "case_id": "s0566",
+   "z": 241,
+   "drawn_for": "stomach",
+   "fold": "val"
+  },
+  {
+   "key": "s0566_z258",
+   "case_id": "s0566",
+   "z": 258,
+   "drawn_for": "stomach",
+   "fold": "val"
+  },
+  {
+   "key": "s0571_z168",
+   "case_id": "s0571",
+   "z": 168,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0571_z170",
+   "case_id": "s0571",
+   "z": 170,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0571_z187",
+   "case_id": "s0571",
+   "z": 187,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0571_z231",
+   "case_id": "s0571",
+   "z": 231,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0584_z061",
+   "case_id": "s0584",
+   "z": 61,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0584_z074",
+   "case_id": "s0584",
+   "z": 74,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0586_z194",
+   "case_id": "s0586",
+   "z": 194,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0586_z213",
+   "case_id": "s0586",
+   "z": 213,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0587_z193",
+   "case_id": "s0587",
+   "z": 193,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s0587_z206",
+   "case_id": "s0587",
+   "z": 206,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s0589_z236",
+   "case_id": "s0589",
+   "z": 236,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0589_z255",
+   "case_id": "s0589",
+   "z": 255,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0592_z186",
+   "case_id": "s0592",
+   "z": 186,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s0592_z196",
+   "case_id": "s0592",
+   "z": 196,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s0592_z200",
+   "case_id": "s0592",
+   "z": 200,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0592_z203",
+   "case_id": "s0592",
+   "z": 203,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0600_z208",
+   "case_id": "s0600",
+   "z": 208,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0600_z258",
+   "case_id": "s0600",
+   "z": 258,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0602_z208",
+   "case_id": "s0602",
+   "z": 208,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s0602_z228",
+   "case_id": "s0602",
+   "z": 228,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s0613_z253",
+   "case_id": "s0613",
+   "z": 253,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0613_z254",
+   "case_id": "s0613",
+   "z": 254,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0616_z263",
+   "case_id": "s0616",
+   "z": 263,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0616_z266",
+   "case_id": "s0616",
+   "z": 266,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0620_z058",
+   "case_id": "s0620",
+   "z": 58,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0620_z072",
+   "case_id": "s0620",
+   "z": 72,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0628_z040",
+   "case_id": "s0628",
+   "z": 40,
+   "drawn_for": "urinary_bladder",
+   "fold": "val"
+  },
+  {
+   "key": "s0628_z049",
+   "case_id": "s0628",
+   "z": 49,
+   "drawn_for": "urinary_bladder",
+   "fold": "val"
+  },
+  {
+   "key": "s0628_z206",
+   "case_id": "s0628",
+   "z": 206,
+   "drawn_for": "liver",
+   "fold": "val"
+  },
+  {
+   "key": "s0628_z241",
+   "case_id": "s0628",
+   "z": 241,
+   "drawn_for": "liver",
+   "fold": "val"
+  },
+  {
+   "key": "s0635_z191",
+   "case_id": "s0635",
+   "z": 191,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0635_z199",
+   "case_id": "s0635",
+   "z": 199,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0649_z200",
+   "case_id": "s0649",
+   "z": 200,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0649_z204",
+   "case_id": "s0649",
+   "z": 204,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0656_z317",
+   "case_id": "s0656",
+   "z": 317,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0656_z325",
+   "case_id": "s0656",
+   "z": 325,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0656_z344",
+   "case_id": "s0656",
+   "z": 344,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0656_z349",
+   "case_id": "s0656",
+   "z": 349,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0657_z241",
+   "case_id": "s0657",
+   "z": 241,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0657_z244",
+   "case_id": "s0657",
+   "z": 244,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0657_z255",
+   "case_id": "s0657",
+   "z": 255,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0657_z287",
+   "case_id": "s0657",
+   "z": 287,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0663_z233",
+   "case_id": "s0663",
+   "z": 233,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0663_z236",
+   "case_id": "s0663",
+   "z": 236,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0663_z340",
+   "case_id": "s0663",
+   "z": 340,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0663_z373",
+   "case_id": "s0663",
+   "z": 373,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0664_z194",
+   "case_id": "s0664",
+   "z": 194,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0664_z208",
+   "case_id": "s0664",
+   "z": 208,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0669_z305",
+   "case_id": "s0669",
+   "z": 305,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0669_z354",
+   "case_id": "s0669",
+   "z": 354,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0702_z151",
+   "case_id": "s0702",
+   "z": 151,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0702_z160",
+   "case_id": "s0702",
+   "z": 160,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0707_z062",
+   "case_id": "s0707",
+   "z": 62,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0707_z069",
+   "case_id": "s0707",
+   "z": 69,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0707_z228",
+   "case_id": "s0707",
+   "z": 228,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0720_z045",
+   "case_id": "s0720",
+   "z": 45,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0720_z056",
+   "case_id": "s0720",
+   "z": 56,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s0732_z038",
+   "case_id": "s0732",
+   "z": 38,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0732_z058",
+   "case_id": "s0732",
+   "z": 58,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0732_z075",
+   "case_id": "s0732",
+   "z": 75,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0732_z093",
+   "case_id": "s0732",
+   "z": 93,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0739_z230",
+   "case_id": "s0739",
+   "z": 230,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0739_z234",
+   "case_id": "s0739",
+   "z": 234,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0747_z030",
+   "case_id": "s0747",
+   "z": 30,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0747_z038",
+   "case_id": "s0747",
+   "z": 38,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0747_z181",
+   "case_id": "s0747",
+   "z": 181,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0747_z183",
+   "case_id": "s0747",
+   "z": 183,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0751_z239",
+   "case_id": "s0751",
+   "z": 239,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0751_z263",
+   "case_id": "s0751",
+   "z": 263,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0752_z056",
+   "case_id": "s0752",
+   "z": 56,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0752_z076",
+   "case_id": "s0752",
+   "z": 76,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0752_z145",
+   "case_id": "s0752",
+   "z": 145,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0752_z177",
+   "case_id": "s0752",
+   "z": 177,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0778_z347",
+   "case_id": "s0778",
+   "z": 347,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0778_z385",
+   "case_id": "s0778",
+   "z": 385,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0784_z116",
+   "case_id": "s0784",
+   "z": 116,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0784_z142",
+   "case_id": "s0784",
+   "z": 142,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0785_z026",
+   "case_id": "s0785",
+   "z": 26,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0785_z030",
+   "case_id": "s0785",
+   "z": 30,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0788_z096",
+   "case_id": "s0788",
+   "z": 96,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0788_z107",
+   "case_id": "s0788",
+   "z": 107,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0794_z373",
+   "case_id": "s0794",
+   "z": 373,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0794_z409",
+   "case_id": "s0794",
+   "z": 409,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0811_z030",
+   "case_id": "s0811",
+   "z": 30,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0811_z040",
+   "case_id": "s0811",
+   "z": 40,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0812_z140",
+   "case_id": "s0812",
+   "z": 140,
+   "drawn_for": "kidney_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0812_z158",
+   "case_id": "s0812",
+   "z": 158,
+   "drawn_for": "kidney_right",
+   "fold": "val"
+  },
+  {
+   "key": "s0842_z198",
+   "case_id": "s0842",
+   "z": 198,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0842_z215",
+   "case_id": "s0842",
+   "z": 215,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0842_z225",
+   "case_id": "s0842",
+   "z": 225,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0842_z269",
+   "case_id": "s0842",
+   "z": 269,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s0843_z026",
+   "case_id": "s0843",
+   "z": 26,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0843_z031",
+   "case_id": "s0843",
+   "z": 31,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0845_z108",
+   "case_id": "s0845",
+   "z": 108,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0845_z144",
+   "case_id": "s0845",
+   "z": 144,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0845_z192",
+   "case_id": "s0845",
+   "z": 192,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0845_z201",
+   "case_id": "s0845",
+   "z": 201,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0853_z043",
+   "case_id": "s0853",
+   "z": 43,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0853_z047",
+   "case_id": "s0853",
+   "z": 47,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0869_z341",
+   "case_id": "s0869",
+   "z": 341,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0869_z371",
+   "case_id": "s0869",
+   "z": 371,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0875_z024",
+   "case_id": "s0875",
+   "z": 24,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0875_z027",
+   "case_id": "s0875",
+   "z": 27,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0878_z209",
+   "case_id": "s0878",
+   "z": 209,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0878_z241",
+   "case_id": "s0878",
+   "z": 241,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s0878_z395",
+   "case_id": "s0878",
+   "z": 395,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0878_z401",
+   "case_id": "s0878",
+   "z": 401,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s0880_z216",
+   "case_id": "s0880",
+   "z": 216,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0880_z220",
+   "case_id": "s0880",
+   "z": 220,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0884_z381",
+   "case_id": "s0884",
+   "z": 381,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0884_z407",
+   "case_id": "s0884",
+   "z": 407,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0894_z250",
+   "case_id": "s0894",
+   "z": 250,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0894_z256",
+   "case_id": "s0894",
+   "z": 256,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0897_z187",
+   "case_id": "s0897",
+   "z": 187,
+   "drawn_for": "thyroid_gland",
+   "fold": "val"
+  },
+  {
+   "key": "s0897_z194",
+   "case_id": "s0897",
+   "z": 194,
+   "drawn_for": "thyroid_gland",
+   "fold": "val"
+  },
+  {
+   "key": "s0899_z060",
+   "case_id": "s0899",
+   "z": 60,
+   "drawn_for": "urinary_bladder",
+   "fold": "val"
+  },
+  {
+   "key": "s0899_z068",
+   "case_id": "s0899",
+   "z": 68,
+   "drawn_for": "urinary_bladder",
+   "fold": "val"
+  },
+  {
+   "key": "s0916_z172",
+   "case_id": "s0916",
+   "z": 172,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0927_z099",
+   "case_id": "s0927",
+   "z": 99,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0927_z105",
+   "case_id": "s0927",
+   "z": 105,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s0927_z273",
+   "case_id": "s0927",
+   "z": 273,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0927_z318",
+   "case_id": "s0927",
+   "z": 318,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0937_z463",
+   "case_id": "s0937",
+   "z": 463,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0937_z475",
+   "case_id": "s0937",
+   "z": 475,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0945_z215",
+   "case_id": "s0945",
+   "z": 215,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0945_z219",
+   "case_id": "s0945",
+   "z": 219,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "val"
+  },
+  {
+   "key": "s0945_z220",
+   "case_id": "s0945",
+   "z": 220,
+   "drawn_for": "gallbladder",
+   "fold": "val"
+  },
+  {
+   "key": "s0945_z222",
+   "case_id": "s0945",
+   "z": 222,
+   "drawn_for": "gallbladder",
+   "fold": "val"
+  },
+  {
+   "key": "s0982_z288",
+   "case_id": "s0982",
+   "z": 288,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0982_z303",
+   "case_id": "s0982",
+   "z": 303,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s0982_z311",
+   "case_id": "s0982",
+   "z": 311,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s0982_z341",
+   "case_id": "s0982",
+   "z": 341,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1013_z067",
+   "case_id": "s1013",
+   "z": 67,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1013_z070",
+   "case_id": "s1013",
+   "z": 70,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1023_z023",
+   "case_id": "s1023",
+   "z": 23,
+   "drawn_for": "stomach",
+   "fold": "val"
+  },
+  {
+   "key": "s1023_z063",
+   "case_id": "s1023",
+   "z": 63,
+   "drawn_for": "stomach",
+   "fold": "val"
+  },
+  {
+   "key": "s1028_z049",
+   "case_id": "s1028",
+   "z": 49,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1028_z073",
+   "case_id": "s1028",
+   "z": 73,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1040_z072",
+   "case_id": "s1040",
+   "z": 72,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s1040_z078",
+   "case_id": "s1040",
+   "z": 78,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s1045_z228",
+   "case_id": "s1045",
+   "z": 228,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1045_z229",
+   "case_id": "s1045",
+   "z": 229,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1061_z228",
+   "case_id": "s1061",
+   "z": 228,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1061_z236",
+   "case_id": "s1061",
+   "z": 236,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1062_z221",
+   "case_id": "s1062",
+   "z": 221,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1062_z230",
+   "case_id": "s1062",
+   "z": 230,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1062_z231",
+   "case_id": "s1062",
+   "z": 231,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1062_z235",
+   "case_id": "s1062",
+   "z": 235,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1066_z019",
+   "case_id": "s1066",
+   "z": 19,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1066_z020",
+   "case_id": "s1066",
+   "z": 20,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1069_z259",
+   "case_id": "s1069",
+   "z": 259,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "val"
+  },
+  {
+   "key": "s1069_z262",
+   "case_id": "s1069",
+   "z": 262,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "val"
+  },
+  {
+   "key": "s1089_z248",
+   "case_id": "s1089",
+   "z": 248,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1089_z250",
+   "case_id": "s1089",
+   "z": 250,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1089_z271",
+   "case_id": "s1089",
+   "z": 271,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1089_z283",
+   "case_id": "s1089",
+   "z": 283,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1089_z294",
+   "case_id": "s1089",
+   "z": 294,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1105_z126",
+   "case_id": "s1105",
+   "z": 126,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1105_z134",
+   "case_id": "s1105",
+   "z": 134,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1110_z052",
+   "case_id": "s1110",
+   "z": 52,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1110_z058",
+   "case_id": "s1110",
+   "z": 58,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1130_z164",
+   "case_id": "s1130",
+   "z": 164,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1130_z168",
+   "case_id": "s1130",
+   "z": 168,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1130_z186",
+   "case_id": "s1130",
+   "z": 186,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1130_z198",
+   "case_id": "s1130",
+   "z": 198,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1137_z259",
+   "case_id": "s1137",
+   "z": 259,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1137_z268",
+   "case_id": "s1137",
+   "z": 268,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1138_z059",
+   "case_id": "s1138",
+   "z": 59,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s1138_z065",
+   "case_id": "s1138",
+   "z": 65,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s1142_z031",
+   "case_id": "s1142",
+   "z": 31,
+   "drawn_for": "spleen",
+   "fold": "val"
+  },
+  {
+   "key": "s1142_z050",
+   "case_id": "s1142",
+   "z": 50,
+   "drawn_for": "spleen",
+   "fold": "val"
+  },
+  {
+   "key": "s1145_z212",
+   "case_id": "s1145",
+   "z": 212,
+   "drawn_for": "gallbladder",
+   "fold": "val"
+  },
+  {
+   "key": "s1145_z221",
+   "case_id": "s1145",
+   "z": 221,
+   "drawn_for": "gallbladder",
+   "fold": "val"
+  },
+  {
+   "key": "s1149_z205",
+   "case_id": "s1149",
+   "z": 205,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s1149_z211",
+   "case_id": "s1149",
+   "z": 211,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s1149_z237",
+   "case_id": "s1149",
+   "z": 237,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s1149_z245",
+   "case_id": "s1149",
+   "z": 245,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s1162_z023",
+   "case_id": "s1162",
+   "z": 23,
+   "drawn_for": "spleen",
+   "fold": "val"
+  },
+  {
+   "key": "s1162_z040",
+   "case_id": "s1162",
+   "z": 40,
+   "drawn_for": "spleen",
+   "fold": "val"
+  },
+  {
+   "key": "s1164_z162",
+   "case_id": "s1164",
+   "z": 162,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1164_z185",
+   "case_id": "s1164",
+   "z": 185,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1183_z262",
+   "case_id": "s1183",
+   "z": 262,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1183_z271",
+   "case_id": "s1183",
+   "z": 271,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1187_z271",
+   "case_id": "s1187",
+   "z": 271,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1187_z295",
+   "case_id": "s1187",
+   "z": 295,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1199_z171",
+   "case_id": "s1199",
+   "z": 171,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "val"
+  },
+  {
+   "key": "s1199_z185",
+   "case_id": "s1199",
+   "z": 185,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "val"
+  },
+  {
+   "key": "s1228_z153",
+   "case_id": "s1228",
+   "z": 153,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "val"
+  },
+  {
+   "key": "s1228_z155",
+   "case_id": "s1228",
+   "z": 155,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "val"
+  },
+  {
+   "key": "s1228_z180",
+   "case_id": "s1228",
+   "z": 180,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "val"
+  },
+  {
+   "key": "s1228_z190",
+   "case_id": "s1228",
+   "z": 190,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "val"
+  },
+  {
+   "key": "s1230_z389",
+   "case_id": "s1230",
+   "z": 389,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1230_z410",
+   "case_id": "s1230",
+   "z": 410,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1287_z258",
+   "case_id": "s1287",
+   "z": 258,
+   "drawn_for": "liver",
+   "fold": "val"
+  },
+  {
+   "key": "s1287_z282",
+   "case_id": "s1287",
+   "z": 282,
+   "drawn_for": "liver",
+   "fold": "val"
+  },
+  {
+   "key": "s1294_z198",
+   "case_id": "s1294",
+   "z": 198,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s1294_z222",
+   "case_id": "s1294",
+   "z": 222,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s1296_z076",
+   "case_id": "s1296",
+   "z": 76,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1296_z099",
+   "case_id": "s1296",
+   "z": 99,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1296_z127",
+   "case_id": "s1296",
+   "z": 127,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1296_z166",
+   "case_id": "s1296",
+   "z": 166,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1299_z050",
+   "case_id": "s1299",
+   "z": 50,
+   "drawn_for": "thyroid_gland",
+   "fold": "val"
+  },
+  {
+   "key": "s1299_z057",
+   "case_id": "s1299",
+   "z": 57,
+   "drawn_for": "thyroid_gland",
+   "fold": "val"
+  },
+  {
+   "key": "s1310_z210",
+   "case_id": "s1310",
+   "z": 210,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1310_z244",
+   "case_id": "s1310",
+   "z": 244,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1312_z056",
+   "case_id": "s1312",
+   "z": 56,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1312_z060",
+   "case_id": "s1312",
+   "z": 60,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1336_z117",
+   "case_id": "s1336",
+   "z": 117,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1336_z139",
+   "case_id": "s1336",
+   "z": 139,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1336_z172",
+   "case_id": "s1336",
+   "z": 172,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1336_z200",
+   "case_id": "s1336",
+   "z": 200,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1350_z180",
+   "case_id": "s1350",
+   "z": 180,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1350_z194",
+   "case_id": "s1350",
+   "z": 194,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1354_z090",
+   "case_id": "s1354",
+   "z": 90,
+   "drawn_for": "stomach",
+   "fold": "val"
+  },
+  {
+   "key": "s1354_z115",
+   "case_id": "s1354",
+   "z": 115,
+   "drawn_for": "stomach",
+   "fold": "val"
+  },
+  {
+   "key": "s1361_z211",
+   "case_id": "s1361",
+   "z": 211,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1361_z212",
+   "case_id": "s1361",
+   "z": 212,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1361_z234",
+   "case_id": "s1361",
+   "z": 234,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1361_z251",
+   "case_id": "s1361",
+   "z": 251,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1362_z170",
+   "case_id": "s1362",
+   "z": 170,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1362_z189",
+   "case_id": "s1362",
+   "z": 189,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1366_z242",
+   "case_id": "s1366",
+   "z": 242,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s1366_z268",
+   "case_id": "s1366",
+   "z": 268,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s1371_z269",
+   "case_id": "s1371",
+   "z": 269,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1371_z278",
+   "case_id": "s1371",
+   "z": 278,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1371_z499",
+   "case_id": "s1371",
+   "z": 499,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s1371_z503",
+   "case_id": "s1371",
+   "z": 503,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s1380_z057",
+   "case_id": "s1380",
+   "z": 57,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1380_z064",
+   "case_id": "s1380",
+   "z": 64,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1383_z246",
+   "case_id": "s1383",
+   "z": 246,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1383_z278",
+   "case_id": "s1383",
+   "z": 278,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1391_z245",
+   "case_id": "s1391",
+   "z": 245,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1391_z286",
+   "case_id": "s1391",
+   "z": 286,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1395_z062",
+   "case_id": "s1395",
+   "z": 62,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1395_z072",
+   "case_id": "s1395",
+   "z": 72,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1395_z279",
+   "case_id": "s1395",
+   "z": 279,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1395_z311",
+   "case_id": "s1395",
+   "z": 311,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1408_z060",
+   "case_id": "s1408",
+   "z": 60,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1408_z067",
+   "case_id": "s1408",
+   "z": 67,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1411_z195",
+   "case_id": "s1411",
+   "z": 195,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1411_z224",
+   "case_id": "s1411",
+   "z": 224,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1434_z075",
+   "case_id": "s1434",
+   "z": 75,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1434_z093",
+   "case_id": "s1434",
+   "z": 93,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1464_z057",
+   "case_id": "s1464",
+   "z": 57,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1464_z085",
+   "case_id": "s1464",
+   "z": 85,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1527_z194",
+   "case_id": "s1527",
+   "z": 194,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1527_z204",
+   "case_id": "s1527",
+   "z": 204,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1636_z131",
+   "case_id": "s1636",
+   "z": 131,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1636_z140",
+   "case_id": "s1636",
+   "z": 140,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1636_z151",
+   "case_id": "s1636",
+   "z": 151,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1636_z163",
+   "case_id": "s1636",
+   "z": 163,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1637_z054",
+   "case_id": "s1637",
+   "z": 54,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1637_z082",
+   "case_id": "s1637",
+   "z": 82,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1710_z196",
+   "case_id": "s1710",
+   "z": 196,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1710_z214",
+   "case_id": "s1710",
+   "z": 214,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1733_z095",
+   "case_id": "s1733",
+   "z": 95,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1733_z107",
+   "case_id": "s1733",
+   "z": 107,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1737_z049",
+   "case_id": "s1737",
+   "z": 49,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1737_z056",
+   "case_id": "s1737",
+   "z": 56,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1749_z346",
+   "case_id": "s1749",
+   "z": 346,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1749_z391",
+   "case_id": "s1749",
+   "z": 391,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1751_z168",
+   "case_id": "s1751",
+   "z": 168,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1751_z183",
+   "case_id": "s1751",
+   "z": 183,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1779_z737",
+   "case_id": "s1779",
+   "z": 737,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1779_z746",
+   "case_id": "s1779",
+   "z": 746,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1780_z386",
+   "case_id": "s1780",
+   "z": 386,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1780_z415",
+   "case_id": "s1780",
+   "z": 415,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1781_z038",
+   "case_id": "s1781",
+   "z": 38,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "val"
+  },
+  {
+   "key": "s1781_z049",
+   "case_id": "s1781",
+   "z": 49,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "val"
+  },
+  {
+   "key": "s1784_z501",
+   "case_id": "s1784",
+   "z": 501,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1784_z508",
+   "case_id": "s1784",
+   "z": 508,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1784_z522",
+   "case_id": "s1784",
+   "z": 522,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1784_z532",
+   "case_id": "s1784",
+   "z": 532,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1789_z205",
+   "case_id": "s1789",
+   "z": 205,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1789_z217",
+   "case_id": "s1789",
+   "z": 217,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1793_z272",
+   "case_id": "s1793",
+   "z": 272,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1793_z275",
+   "case_id": "s1793",
+   "z": 275,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1794_z779",
+   "case_id": "s1794",
+   "z": 779,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1794_z783",
+   "case_id": "s1794",
+   "z": 783,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1798_z251",
+   "case_id": "s1798",
+   "z": 251,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1798_z256",
+   "case_id": "s1798",
+   "z": 256,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1803_z804",
+   "case_id": "s1803",
+   "z": 804,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1803_z805",
+   "case_id": "s1803",
+   "z": 805,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1815_z226",
+   "case_id": "s1815",
+   "z": 226,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s1815_z243",
+   "case_id": "s1815",
+   "z": 243,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s1815_z255",
+   "case_id": "s1815",
+   "z": 255,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1815_z258",
+   "case_id": "s1815",
+   "z": 258,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1821_z262",
+   "case_id": "s1821",
+   "z": 262,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1821_z299",
+   "case_id": "s1821",
+   "z": 299,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1831_z840",
+   "case_id": "s1831",
+   "z": 840,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s1831_z855",
+   "case_id": "s1831",
+   "z": 855,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s1835_z490",
+   "case_id": "s1835",
+   "z": 490,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1835_z500",
+   "case_id": "s1835",
+   "z": 500,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1836_z858",
+   "case_id": "s1836",
+   "z": 858,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1836_z860",
+   "case_id": "s1836",
+   "z": 860,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1840_z249",
+   "case_id": "s1840",
+   "z": 249,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1840_z269",
+   "case_id": "s1840",
+   "z": 269,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1847_z238",
+   "case_id": "s1847",
+   "z": 238,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1847_z264",
+   "case_id": "s1847",
+   "z": 264,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1848_z751",
+   "case_id": "s1848",
+   "z": 751,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1848_z782",
+   "case_id": "s1848",
+   "z": 782,
+   "drawn_for": "kidney_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1849_z170",
+   "case_id": "s1849",
+   "z": 170,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1849_z181",
+   "case_id": "s1849",
+   "z": 181,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1865_z162",
+   "case_id": "s1865",
+   "z": 162,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1865_z163",
+   "case_id": "s1865",
+   "z": 163,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1865_z169",
+   "case_id": "s1865",
+   "z": 169,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1865_z199",
+   "case_id": "s1865",
+   "z": 199,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1866_z237",
+   "case_id": "s1866",
+   "z": 237,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1866_z243",
+   "case_id": "s1866",
+   "z": 243,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1885_z237",
+   "case_id": "s1885",
+   "z": 237,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1885_z266",
+   "case_id": "s1885",
+   "z": 266,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s1903_z081",
+   "case_id": "s1903",
+   "z": 81,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1903_z082",
+   "case_id": "s1903",
+   "z": 82,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1904_z836",
+   "case_id": "s1904",
+   "z": 836,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1904_z851",
+   "case_id": "s1904",
+   "z": 851,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1906_z198",
+   "case_id": "s1906",
+   "z": 198,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1906_z226",
+   "case_id": "s1906",
+   "z": 226,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1906_z250",
+   "case_id": "s1906",
+   "z": 250,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1906_z253",
+   "case_id": "s1906",
+   "z": 253,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1906_z262",
+   "case_id": "s1906",
+   "z": 262,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1906_z269",
+   "case_id": "s1906",
+   "z": 269,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1906_z415",
+   "case_id": "s1906",
+   "z": 415,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s1906_z420",
+   "case_id": "s1906",
+   "z": 420,
+   "drawn_for": "thyroid_gland",
+   "fold": "train"
+  },
+  {
+   "key": "s1915_z213",
+   "case_id": "s1915",
+   "z": 213,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1915_z244",
+   "case_id": "s1915",
+   "z": 244,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1929_z227",
+   "case_id": "s1929",
+   "z": 227,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1929_z231",
+   "case_id": "s1929",
+   "z": 231,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1936_z106",
+   "case_id": "s1936",
+   "z": 106,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1936_z118",
+   "case_id": "s1936",
+   "z": 118,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1937_z218",
+   "case_id": "s1937",
+   "z": 218,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s1937_z225",
+   "case_id": "s1937",
+   "z": 225,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1937_z232",
+   "case_id": "s1937",
+   "z": 232,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1937_z256",
+   "case_id": "s1937",
+   "z": 256,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s1938_z246",
+   "case_id": "s1938",
+   "z": 246,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1938_z263",
+   "case_id": "s1938",
+   "z": 263,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s1950_z875",
+   "case_id": "s1950",
+   "z": 875,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1950_z886",
+   "case_id": "s1950",
+   "z": 886,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1950_z976",
+   "case_id": "s1950",
+   "z": 976,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1950_z1001",
+   "case_id": "s1950",
+   "z": 1001,
+   "drawn_for": "lung_upper_lobe_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1953_z854",
+   "case_id": "s1953",
+   "z": 854,
+   "drawn_for": "liver",
+   "fold": "val"
+  },
+  {
+   "key": "s1953_z873",
+   "case_id": "s1953",
+   "z": 873,
+   "drawn_for": "spleen",
+   "fold": "val"
+  },
+  {
+   "key": "s1953_z885",
+   "case_id": "s1953",
+   "z": 885,
+   "drawn_for": "liver",
+   "fold": "val"
+  },
+  {
+   "key": "s1953_z890",
+   "case_id": "s1953",
+   "z": 890,
+   "drawn_for": "spleen",
+   "fold": "val"
+  },
+  {
+   "key": "s1964_z375",
+   "case_id": "s1964",
+   "z": 375,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1964_z435",
+   "case_id": "s1964",
+   "z": 435,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1965_z050",
+   "case_id": "s1965",
+   "z": 50,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s1965_z067",
+   "case_id": "s1965",
+   "z": 67,
+   "drawn_for": "pancreas",
+   "fold": "val"
+  },
+  {
+   "key": "s1973_z062",
+   "case_id": "s1973",
+   "z": 62,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1973_z064",
+   "case_id": "s1973",
+   "z": 64,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1979_z256",
+   "case_id": "s1979",
+   "z": 256,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1979_z268",
+   "case_id": "s1979",
+   "z": 268,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s1982_z197",
+   "case_id": "s1982",
+   "z": 197,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1982_z242",
+   "case_id": "s1982",
+   "z": 242,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s1986_z250",
+   "case_id": "s1986",
+   "z": 250,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "val"
+  },
+  {
+   "key": "s1986_z255",
+   "case_id": "s1986",
+   "z": 255,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "val"
+  },
+  {
+   "key": "s1990_z051",
+   "case_id": "s1990",
+   "z": 51,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1990_z058",
+   "case_id": "s1990",
+   "z": 58,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s1990_z194",
+   "case_id": "s1990",
+   "z": 194,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s1990_z200",
+   "case_id": "s1990",
+   "z": 200,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s1994_z154",
+   "case_id": "s1994",
+   "z": 154,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s1994_z162",
+   "case_id": "s1994",
+   "z": 162,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s2017_z036",
+   "case_id": "s2017",
+   "z": 36,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2017_z046",
+   "case_id": "s2017",
+   "z": 46,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2022_z240",
+   "case_id": "s2022",
+   "z": 240,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2022_z243",
+   "case_id": "s2022",
+   "z": 243,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2025_z261",
+   "case_id": "s2025",
+   "z": 261,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2025_z277",
+   "case_id": "s2025",
+   "z": 277,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s2025_z289",
+   "case_id": "s2025",
+   "z": 289,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s2029_z257",
+   "case_id": "s2029",
+   "z": 257,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "val"
+  },
+  {
+   "key": "s2029_z259",
+   "case_id": "s2029",
+   "z": 259,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "val"
+  },
+  {
+   "key": "s2035_z324",
+   "case_id": "s2035",
+   "z": 324,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s2035_z354",
+   "case_id": "s2035",
+   "z": 354,
+   "drawn_for": "lung_upper_lobe_left",
+   "fold": "train"
+  },
+  {
+   "key": "s2039_z203",
+   "case_id": "s2039",
+   "z": 203,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2039_z209",
+   "case_id": "s2039",
+   "z": 209,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2041_z041",
+   "case_id": "s2041",
+   "z": 41,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s2041_z047",
+   "case_id": "s2041",
+   "z": 47,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "val"
+  },
+  {
+   "key": "s2042_z253",
+   "case_id": "s2042",
+   "z": 253,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s2042_z263",
+   "case_id": "s2042",
+   "z": 263,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s2042_z264",
+   "case_id": "s2042",
+   "z": 264,
+   "drawn_for": "spleen",
+   "fold": "train"
+  },
+  {
+   "key": "s2042_z270",
+   "case_id": "s2042",
+   "z": 270,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2042_z271",
+   "case_id": "s2042",
+   "z": 271,
+   "drawn_for": "adrenal_gland_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2042_z277",
+   "case_id": "s2042",
+   "z": 277,
+   "drawn_for": "stomach",
+   "fold": "train"
+  },
+  {
+   "key": "s2059_z255",
+   "case_id": "s2059",
+   "z": 255,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s2059_z265",
+   "case_id": "s2059",
+   "z": 265,
+   "drawn_for": "gallbladder",
+   "fold": "train"
+  },
+  {
+   "key": "s2063_z201",
+   "case_id": "s2063",
+   "z": 201,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2063_z219",
+   "case_id": "s2063",
+   "z": 219,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s2063_z228",
+   "case_id": "s2063",
+   "z": 228,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s2063_z229",
+   "case_id": "s2063",
+   "z": 229,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2066_z221",
+   "case_id": "s2066",
+   "z": 221,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2066_z222",
+   "case_id": "s2066",
+   "z": 222,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2069_z035",
+   "case_id": "s2069",
+   "z": 35,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s2069_z049",
+   "case_id": "s2069",
+   "z": 49,
+   "drawn_for": "urinary_bladder",
+   "fold": "train"
+  },
+  {
+   "key": "s2074_z841",
+   "case_id": "s2074",
+   "z": 841,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s2074_z847",
+   "case_id": "s2074",
+   "z": 847,
+   "drawn_for": "kidney_cyst_left",
+   "fold": "train"
+  },
+  {
+   "key": "s2076_z126",
+   "case_id": "s2076",
+   "z": 126,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2076_z134",
+   "case_id": "s2076",
+   "z": 134,
+   "drawn_for": "kidney_right",
+   "fold": "train"
+  },
+  {
+   "key": "s2088_z021",
+   "case_id": "s2088",
+   "z": 21,
+   "drawn_for": "gallbladder",
+   "fold": "val"
+  },
+  {
+   "key": "s2088_z024",
+   "case_id": "s2088",
+   "z": 24,
+   "drawn_for": "gallbladder",
+   "fold": "val"
+  },
+  {
+   "key": "s2127_z089",
+   "case_id": "s2127",
+   "z": 89,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s2127_z110",
+   "case_id": "s2127",
+   "z": 110,
+   "drawn_for": "pancreas",
+   "fold": "train"
+  },
+  {
+   "key": "s2131_z057",
+   "case_id": "s2131",
+   "z": 57,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s2131_z103",
+   "case_id": "s2131",
+   "z": 103,
+   "drawn_for": "liver",
+   "fold": "train"
+  },
+  {
+   "key": "s2140_z082",
+   "case_id": "s2140",
+   "z": 82,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "val"
+  },
+  {
+   "key": "s2140_z085",
+   "case_id": "s2140",
+   "z": 85,
+   "drawn_for": "kidney_cyst_right",
+   "fold": "val"
+  },
+  {
+   "key": "s2140_z107",
+   "case_id": "s2140",
+   "z": 107,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "val"
+  },
+  {
+   "key": "s2140_z115",
+   "case_id": "s2140",
+   "z": 115,
+   "drawn_for": "adrenal_gland_left",
+   "fold": "val"
+  }
+ ]
+}
