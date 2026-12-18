@@ -13,10 +13,15 @@ pass. The models are never trained; the only fitted parts are linear probes on t
 
 ```
 request + CT slice ──► model ──► mask
-                          │
-         check every stage, in order: perception ► reasoning ► localisation ► mask
-                          │
-         first failing stage ► issue ► one-line explanation ► matched repair ► re-run   (at most 3 rounds)
+                         │
+                         ▼
+ check each stage in order: perception ► reasoning ► localisation ► mask
+                         │
+                         ▼
+ first failing stage ► issue ► one-line explanation ► matched repair
+                         │
+                         ▼
+ re-run the model and check again (at most three rounds)
 ```
 
 | stage | check | issues it names | matched repairs |
